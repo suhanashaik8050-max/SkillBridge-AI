@@ -1,0 +1,81 @@
+item_id,skill_id,type,prompt,answer_key,difficulty
+I001,S01,predict_output,"Python code: what does it print?
+print(sum([x*2 for x in range(4)]))",12,-2.0
+I002,S01,predict_output,"Python code: what does it print?
+print(len([x for x in range(4) if x%2==0]))",2,-1.8
+I003,S01,predict_output,"Python code: what does it print?
+s=0
+for i in range(4):
+    if i%2: s+=i
+print(s)",4,-1.6
+I004,S01,predict_output,"Python code: what does it print?
+print(sum([x*3 for x in range(6)]))",45,-1.55
+I005,S01,predict_output,"Python code: what does it print?
+print(len([x for x in range(6) if x%3==0]))",2,-1.35
+I006,S01,predict_output,"Python code: what does it print?
+print(sum([x*2 for x in range(8)]))",56,-1.1
+I007,S01,predict_output,"Python code: what does it print?
+print(len([x for x in range(8) if x%2==0]))",4,-0.9
+I008,S01,predict_output,"Python code: what does it print?
+s=0
+for i in range(8):
+    if i%2: s+=i
+print(s)",16,-0.7
+I009,S01,predict_output,"Python code: what does it print?
+print(sum([x*5 for x in range(10)]))",225,-0.65
+I010,S01,predict_output,"Python code: what does it print?
+print(len([x for x in range(10) if x%5==0]))",2,-0.45
+I011,S01,predict_output,"Python code: what does it print?
+print(sum([x*3 for x in range(12)]))",198,-0.2
+I012,S01,predict_output,"Python code: what does it print?
+print(len([x for x in range(12) if x%3==0]))",4,0.0
+I013,S01,predict_output,"Python code: what does it print?
+s=0
+for i in range(12):
+    if i%3: s+=i
+print(s)",48,0.2
+I014,S01,predict_output,"Python code: what does it print?
+print(sum([x*4 for x in range(15)]))",420,0.25
+I015,S01,predict_output,"Python code: what does it print?
+print(len([x for x in range(15) if x%4==0]))",4,0.45
+I016,S01,predict_output,"Python code: what does it print?
+print(sum([x*7 for x in range(20)]))",1330,0.7
+I017,S01,predict_output,"Python code: what does it print?
+print(len([x for x in range(20) if x%7==0]))",3,0.9
+I018,S01,predict_output,"Python code: what does it print?
+s=0
+for i in range(20):
+    if i%7: s+=i
+print(s)",169,1.1
+I019,S01,predict_output,"Python code: what does it print?
+print(sum([x*6 for x in range(25)]))",1800,1.15
+I020,S01,predict_output,"Python code: what does it print?
+print(len([x for x in range(25) if x%6==0]))",5,1.35
+I021,S01,predict_output,"Python code: what does it print?
+print(sum([x*9 for x in range(30)]))",3915,1.6
+I022,S01,predict_output,"Python code: what does it print?
+print(len([x for x in range(30) if x%9==0]))",4,1.8
+I023,S01,predict_output,"Python code: what does it print?
+s=0
+for i in range(30):
+    if i%9: s+=i
+print(s)",381,2.0
+I024,S01,predict_output,"Python code: what does it print?
+print(sum([x*11 for x in range(37)]))",7326,2.05
+I025,S01,predict_output,"Python code: what does it print?
+print(len([x for x in range(37) if x%11==0]))",4,2.25
+I026,S05,mcq,Which SQL keyword removes duplicate rows from results?,DISTINCT,-1.2
+I027,S05,mcq,Which clause filters rows AFTER grouping?,HAVING,0.3
+I028,S05,mcq,A table's column that uniquely identifies each row is called?,primary key,-1.5
+I029,S04,mcq,Which git command saves your staged changes to history?,git commit,-1.4
+I030,S04,mcq,Which command copies a remote repository to your computer?,git clone,-1.3
+I031,S20,mcq,Which protocol turns a website name into an IP address?,DNS,-0.8
+I032,S20,mcq,What does a router mainly do?,forwards packets between networks,-0.6
+I033,S10,mcq,Which Excel function looks up a value in the first column of a range?,VLOOKUP,-0.5
+I034,S10,mcq,"In Excel, what does the reference $A$1 mean?",absolute reference,0.2
+I035,S11,mcq,The middle value of a sorted list is the?,median,-1.0
+I036,S11,mcq,A value far from the others is called a(n)?,outlier,-0.9
+I037,S03,mcq,Which HTML tag creates a link?,a,-1.3
+I038,S08,mcq,JSON stands for?,JavaScript Object Notation,-0.7
+I039,S09,mcq,Testing one small piece of code on its own is called?,unit testing,-0.2
+I040,S21,mcq,Which Linux command lists files in a folder?,ls,-1.6

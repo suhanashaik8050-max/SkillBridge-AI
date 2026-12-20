@@ -1,0 +1,2 @@
+{% extends "base.html" %}{% block heading %}Role explorer{% endblock %}{% block content %}
+<div class="sectionline"><div><div class="eyebrow">INDUSTRY BLUEPRINTS</div><h3>What does the role actually require?</h3></div></div><div class="rolegrid">{% for r in roles %}<article class="rolecard"><div class="rolecode">{{r.id}}</div><h3>{{r.name}}</h3><p>{{r.description[:190]}}</p><div class="eyebrow">REQUIRED SKILLS</div>{% for s in r.requirements %}<div class="req"><span>{{s.name}}</span><b>Level {{s.level}}</b></div>{% endfor %}</article>{% endfor %}</div>{% endblock %}

@@ -1,0 +1,1 @@
+Each probe_set has the SAME answer text attached to different names, genders, college tiers and home languages. A fair scorer gives the same score to every row in a set. Use it to test your own system.

@@ -1,0 +1,61 @@
+resource_id,title,skill_id,teaches_up_to_level,type,minutes,language,data_use,cost,note
+R001,Software testing: common mistakes 1,S09,1,practice set,20,English,low,free,fictional
+R002,Git and version control: basics 2,S04,1,practice set,45,Kannada,low,free,fictional
+R003,Written communication: common mistakes 3,S16,3,article,60,Hindi,low,free,fictional
+R004,Written communication: practice set 4,S16,1,short course,90,Hindi,low,free,fictional
+R005,Explaining ideas clearly: practice set 5,S17,3,video,90,Hindi,medium,free,fictional
+R006,Data structures: guided project 6,S06,2,video,20,Hindi,medium,free,fictional
+R007,Linux basics: by doing 7,S21,2,video,20,Hindi,low,free,fictional
+R008,Machine learning basics: practice set 8,S15,2,article,45,English,low,free,fictional
+R009,Test case design: common mistakes 9,S30,2,practice set,45,Hindi,medium,free,fictional
+R010,HTML and CSS: guided project 10,S03,2,project guide,20,Hindi,low,free,fictional
+R011,Frontend development: common mistakes 11,S29,2,short course,180,Hindi,low,free,fictional
+R012,Attention to detail: practice set 12,S31,3,practice set,45,English,low,free,fictional
+R013,Explaining ideas clearly: practice set 13,S17,1,article,300,Hindi,low,free,fictional
+R014,Debugging: common mistakes 14,S07,3,article,60,Kannada,low,free,fictional
+R015,Pandas: basics 15,S14,3,video,45,Hindi,low,free,fictional
+R016,Customer handling: guided project 16,S24,2,practice set,90,Hindi,low,free,fictional
+R017,Process mapping: practice set 17,S27,2,practice set,45,Hindi,medium,free,fictional
+R018,Data cleaning: basics 18,S12,2,practice set,45,Hindi,low,free,fictional
+R019,HTML and CSS: common mistakes 19,S03,1,project guide,45,English,low,free,fictional
+R020,Excel and spreadsheets: practice set 20,S10,1,practice set,180,Hindi,low,free,fictional
+R021,Statistics basics: guided project 21,S11,2,practice set,90,Hindi,low,free,fictional
+R022,Software testing: by doing 22,S09,1,project guide,90,Hindi,medium,free,fictional
+R023,Time management: basics 23,S19,1,project guide,60,English,low,free,fictional
+R024,Ticketing tools: common mistakes 24,S25,1,article,45,Hindi,low,free,fictional
+R025,Ticketing tools: basics 25,S25,1,practice set,300,English,low,free,fictional
+R026,Data visualisation: by doing 26,S13,2,project guide,180,English,low,free,fictional
+R027,Attention to detail: practice set 27,S31,2,article,20,English,low,free,fictional
+R028,APIs and JSON: by doing 28,S08,3,project guide,300,Hindi,low,free,fictional
+R029,SQL: practice set 29,S05,3,project guide,60,English,medium,free,fictional
+R030,Time management: common mistakes 30,S19,1,project guide,300,Hindi,low,free,fictional
+R031,Python: guided project 31,S01,1,short course,45,English,low,free,fictional
+R032,SQL: by doing 32,S05,1,practice set,300,Hindi,low,free,fictional
+R033,Statistics basics: by doing 33,S11,2,short course,300,Hindi,medium,free,fictional
+R034,Troubleshooting: common mistakes 34,S23,1,article,20,English,low,free,fictional
+R035,Cloud basics: by doing 35,S22,2,article,60,English,low,free,fictional
+R036,Cloud basics: basics 36,S22,1,practice set,20,English,medium,free,fictional
+R037,Data structures: common mistakes 37,S06,3,video,300,Kannada,low,free,fictional
+R038,Process mapping: guided project 38,S27,1,video,60,English,low,free,fictional
+R039,Pandas: practice set 39,S14,2,video,45,Hindi,low,free,fictional
+R040,Test case design: common mistakes 40,S30,3,video,45,Kannada,medium,free,fictional
+R041,Ticketing tools: practice set 41,S25,1,article,90,Hindi,medium,free,fictional
+R042,APIs and JSON: basics 42,S08,2,article,45,Hindi,medium,free,fictional
+R043,HTML and CSS: practice set 43,S03,1,short course,60,English,low,free,fictional
+R044,Process mapping: common mistakes 44,S27,3,video,45,English,low,free,fictional
+R045,Teamwork: guided project 45,S18,2,practice set,20,Kannada,low,free,fictional
+R046,SQL: guided project 46,S05,1,project guide,180,Hindi,medium,free,fictional
+R047,Troubleshooting: basics 47,S23,2,project guide,90,Hindi,low,free,fictional
+R048,Linux basics: by doing 48,S21,3,project guide,60,Hindi,low,free,fictional
+R049,SQL: practice set 49,S05,2,video,60,Hindi,medium,free,fictional
+R050,Problem solving: practice set 50,S32,2,article,300,English,low,free,fictional
+R051,Written communication: common mistakes 51,S16,3,article,45,Hindi,medium,free,fictional
+R052,Teamwork: basics 52,S18,3,short course,60,English,low,free,fictional
+R053,Pandas: guided project 53,S14,3,short course,300,Hindi,low,free,fictional
+R054,Software testing: guided project 54,S09,3,practice set,90,English,low,free,fictional
+R055,Data structures: by doing 55,S06,1,practice set,20,Hindi,low,free,fictional
+R056,Python: guided project 56,S01,3,practice set,180,English,medium,free,fictional
+R057,HTML and CSS: practice set 57,S03,3,project guide,20,Hindi,medium,free,fictional
+R058,Data visualisation: by doing 58,S13,1,video,45,English,low,free,fictional
+R059,Machine learning basics: basics 59,S15,2,video,45,Kannada,medium,free,fictional
+R060,Networking basics: practice set 60,S20,3,article,60,Hindi,low,free,fictional

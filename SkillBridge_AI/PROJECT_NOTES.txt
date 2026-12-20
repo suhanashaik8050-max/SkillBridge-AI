@@ -1,0 +1,4 @@
+SkillBridge AI is a proposed implementation based on the supplied PS3 mock kit.
+The official CodeBharat problem statement and judging rubric were not supplied.
+All sample learner and resource data are fictional, as stated in the source kit.
+The application uses a local heuristic for open-answer practice and labels it honestly.

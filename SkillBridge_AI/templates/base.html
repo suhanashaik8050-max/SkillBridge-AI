@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SkillBridge AI</title><link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}"></head>
+<body><div class="shell"><aside class="sidebar"><a class="brand" href="/"><span class="brandmark">S</span><span>SkillBridge <small>AI PLATFORM</small></span></a>
+<nav><a class="{{'active' if active=='dashboard' else ''}}" href="/">◈ &nbsp;Overview</a><a class="{{'active' if active=='learners' else ''}}" href="/learners">♙ &nbsp;Learners</a><a class="{{'active' if active=='assessment' else ''}}" href="/assessment">⌁ &nbsp;Assessment Lab</a><a class="{{'active' if active=='jobs' else ''}}" href="/jobs">▣ &nbsp;Role Explorer</a><a class="{{'active' if active=='learning' else ''}}" href="/learning">✧ &nbsp;Learning Hub</a><a class="{{'active' if active=='recruiter' else ''}}" href="/recruiter">◎ &nbsp;Recruiter Studio</a><a class="{{'active' if active=='fairness' else ''}}" href="/fairness">◇ &nbsp;Fairness Audit</a></nav>
+<div class="sidefoot"><span class="pulse"></span> LOCAL DEMO MODE<br><small>Evidence-first • Offline-ready</small></div></aside>
+<main class="main"><header><div><div class="eyebrow">CODEBHARAT 2026 · PS3 MOCK KIT</div><h1>{% block heading %}Overview{% endblock %}</h1></div><div class="topright"><span class="live"></span> System ready <span class="avatar">SB</span></div></header>
+{% with messages=get_flashed_messages() %}{% if messages %}<div class="notice">{{messages[0]}}</div>{% endif %}{% endwith %}
+{% block content %}{% endblock %}<footer>SkillBridge AI <span>· Demonstration platform using fictional mock data</span></footer></main></div></body></html>

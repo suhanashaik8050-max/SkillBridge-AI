@@ -1,0 +1,234 @@
+[
+ {
+  "role_id": "J01",
+  "title": "Junior Software Developer",
+  "required_skills": [
+   {
+    "skill_id": "S01",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S04",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S05",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S07",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S06",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S32",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S18",
+    "min_level": 2
+   }
+  ],
+  "jd_text": "We need a junior developer who can write clean Python, use Git, query databases and fix bugs. Freshers welcome. Good communication a plus. Hybrid, Hubballi."
+ },
+ {
+  "role_id": "J02",
+  "title": "Web Developer (trainee)",
+  "required_skills": [
+   {
+    "skill_id": "S03",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S02",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S29",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S04",
+    "min_level": 1
+   },
+   {
+    "skill_id": "S08",
+    "min_level": 1
+   }
+  ],
+  "jd_text": "Trainee web developer to build and maintain company websites. HTML, CSS, JavaScript required. Portfolio of 2 small sites preferred."
+ },
+ {
+  "role_id": "J03",
+  "title": "Data Analyst (junior)",
+  "required_skills": [
+   {
+    "skill_id": "S10",
+    "min_level": 3
+   },
+   {
+    "skill_id": "S05",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S11",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S12",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S13",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S16",
+    "min_level": 2
+   }
+  ],
+  "jd_text": "Junior analyst to prepare weekly reports from sales data. Strong Excel, basic SQL and statistics. Must explain findings to non-technical managers."
+ },
+ {
+  "role_id": "J04",
+  "title": "QA Tester",
+  "required_skills": [
+   {
+    "skill_id": "S09",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S30",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S31",
+    "min_level": 3
+   },
+   {
+    "skill_id": "S16",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S07",
+    "min_level": 1
+   }
+  ],
+  "jd_text": "QA tester to design test cases and report bugs clearly. Eye for detail and clear written reports."
+ },
+ {
+  "role_id": "J05",
+  "title": "IT Support Executive",
+  "required_skills": [
+   {
+    "skill_id": "S23",
+    "min_level": 3
+   },
+   {
+    "skill_id": "S20",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S21",
+    "min_level": 1
+   },
+   {
+    "skill_id": "S24",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S25",
+    "min_level": 2
+   }
+  ],
+  "jd_text": "Support executive for a 100-person office. Troubleshoot laptops, networks and user issues. Calm with users."
+ },
+ {
+  "role_id": "J06",
+  "title": "Technical Customer Support Associate",
+  "required_skills": [
+   {
+    "skill_id": "S24",
+    "min_level": 3
+   },
+   {
+    "skill_id": "S16",
+    "min_level": 3
+   },
+   {
+    "skill_id": "S23",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S25",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S17",
+    "min_level": 2
+   }
+  ],
+  "jd_text": "Support associate for a software product. Answer customers by email and chat in English and one Indian language."
+ },
+ {
+  "role_id": "J07",
+  "title": "Business Analyst (trainee)",
+  "required_skills": [
+   {
+    "skill_id": "S26",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S27",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S16",
+    "min_level": 3
+   },
+   {
+    "skill_id": "S17",
+    "min_level": 3
+   },
+   {
+    "skill_id": "S10",
+    "min_level": 2
+   }
+  ],
+  "jd_text": "Trainee analyst to gather requirements and map processes with clients. Strong communication."
+ },
+ {
+  "role_id": "J08",
+  "title": "Backend Trainee",
+  "required_skills": [
+   {
+    "skill_id": "S28",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S01",
+    "min_level": 3
+   },
+   {
+    "skill_id": "S05",
+    "min_level": 3
+   },
+   {
+    "skill_id": "S08",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S04",
+    "min_level": 2
+   },
+   {
+    "skill_id": "S09",
+    "min_level": 1
+   }
+  ],
+  "jd_text": "Backend trainee to build APIs and databases. Python and SQL required."
+ }
+]

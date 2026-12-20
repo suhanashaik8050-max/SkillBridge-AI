@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block heading %}Learner directory{% endblock %}{% block content %}
+<div class="sectionline"><div><div class="eyebrow">120 FICTIONAL PROFILES</div><h3>Find a learner</h3></div></div>
+<form class="search" method="get"><input name="q" value="{{q}}" placeholder="Search name, learner ID, language or target role…"><button class="btn">Search ↗</button></form>
+<section class="panel"><div class="tablewrap"><table><thead><tr><th>LEARNER</th><th>GOAL ROLE</th><th>LANGUAGE</th><th>WEEKLY HOURS</th><th>COLLEGE TIER</th><th>PROFILE</th></tr></thead><tbody>{% for l in learners %}<tr><td><b>{{l.first_name}}</b><small>{{l.learner_id}}</small></td><td>{{l.target_role}}</td><td>{{l.preferred_language}}</td><td>{{l.weekly_hours_available}} hrs</td><td>{{l.college_tier}}</td><td><a class="textlink" href="/learner/{{l.learner_id}}">Open passport ↗</a></td></tr>{% endfor %}</tbody></table></div></section>{% endblock %}

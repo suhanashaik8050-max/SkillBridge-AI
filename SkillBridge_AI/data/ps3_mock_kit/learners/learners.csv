@@ -1,0 +1,121 @@
+learner_id,first_name,gender,college_tier,marks_percent,preferred_language,device,connectivity,weekly_hours_available,target_role
+L001,Rohan,M,Tier 3,79.1,Marathi,basic smartphone,patchy,3,J04
+L002,Kunal,M,Tier 1,82.5,Hindi,basic smartphone,stable,8,J01
+L003,Lakshmi,F,Tier 3,66.8,English,own laptop,daily data limit,15,J06
+L004,Lakshmi,F,Tier 2,76.4,Kannada,mid smartphone,patchy,3,J06
+L005,Ritu,F,Tier 2,55.2,Hindi,shared laptop,stable,3,J06
+L006,Harpreet,M,Tier 3,71.5,Hindi,basic smartphone,patchy,15,J08
+L007,Farhan,M,Tier 3,78.3,Hindi,basic smartphone,stable,10,J06
+L008,Lakshmi,F,Tier 2,72.7,Hindi,basic smartphone,patchy,3,J01
+L009,Vikram,M,Tier 3,52.9,English,basic smartphone,daily data limit,8,J02
+L010,Harpreet,M,Tier 1,52.8,Hindi,basic smartphone,daily data limit,3,J05
+L011,Vikram,M,Tier 3,68.0,Marathi,shared laptop,daily data limit,5,J01
+L012,Meera,F,Tier 2,57.6,Hindi,basic smartphone,daily data limit,5,J06
+L013,Basavaraj,M,Tier 2,68.1,Telugu,shared laptop,stable,10,J04
+L014,Neha,F,Tier 3,66.7,Kannada,mid smartphone,patchy,8,J06
+L015,Manjunath,M,Tier 1,69.4,Kannada,basic smartphone,stable,15,J08
+L016,Zoya,F,Tier 3,69.0,English,basic smartphone,patchy,5,J05
+L017,Suresh,M,Tier 3,65.9,Hindi,mid smartphone,patchy,15,J03
+L018,Divya,F,Tier 2,65.1,Hindi,basic smartphone,stable,10,J06
+L019,Kunal,M,Tier 3,53.7,Hindi,mid smartphone,daily data limit,5,J07
+L020,Rohan,M,Tier 2,63.3,Kannada,own laptop,stable,8,J01
+L021,Divya,F,Tier 3,64.6,Hindi,basic smartphone,stable,3,J03
+L022,Rohan,M,Tier 2,67.9,Kannada,mid smartphone,daily data limit,3,J04
+L023,Shweta,F,Tier 3,54.6,English,mid smartphone,daily data limit,5,J01
+L024,Arjun,M,Tier 3,62.2,English,own laptop,patchy,3,J06
+L025,Arjun,M,Tier 3,77.0,Marathi,basic smartphone,stable,10,J06
+L026,Manjunath,M,Tier 3,56.1,Hindi,mid smartphone,patchy,15,J01
+L027,Meera,F,Tier 3,59.7,Telugu,basic smartphone,patchy,15,J01
+L028,Neha,F,Tier 3,70.5,Hindi,shared laptop,patchy,10,J06
+L029,Kavya,F,Tier 1,69.7,Kannada,mid smartphone,patchy,10,J06
+L030,Kavya,F,Tier 3,57.3,Kannada,mid smartphone,stable,8,J03
+L031,Asha,F,Tier 3,51.9,Kannada,basic smartphone,patchy,5,J06
+L032,Imran,M,Tier 3,75.3,English,shared laptop,patchy,5,J04
+L033,Harpreet,M,Tier 2,60.8,English,shared laptop,daily data limit,3,J05
+L034,Suresh,M,Tier 2,51.0,English,basic smartphone,patchy,8,J01
+L035,Kavya,F,Tier 2,65.7,English,basic smartphone,patchy,8,J08
+L036,Farhan,M,Tier 1,66.3,English,shared laptop,stable,3,J08
+L037,Ritu,F,Tier 1,67.3,Kannada,shared laptop,stable,8,J02
+L038,Pooja,F,Tier 3,61.7,Kannada,basic smartphone,daily data limit,3,J08
+L039,Manjunath,M,Tier 2,48,English,basic smartphone,daily data limit,15,J03
+L040,Vikram,M,Tier 3,70.8,Hindi,basic smartphone,daily data limit,8,J03
+L041,Arjun,M,Tier 2,72.5,Telugu,own laptop,daily data limit,10,J02
+L042,Neha,F,Tier 1,74.8,English,basic smartphone,daily data limit,8,J03
+L043,Kunal,M,Tier 2,55.6,Kannada,own laptop,daily data limit,3,J06
+L044,Pooja,F,Tier 3,65.9,Kannada,basic smartphone,daily data limit,3,J01
+L045,Basavaraj,M,Tier 3,59.6,English,basic smartphone,patchy,3,J03
+L046,Imran,M,Tier 2,58.5,Kannada,own laptop,patchy,5,J07
+L047,Zoya,F,Tier 1,65.9,Kannada,mid smartphone,patchy,3,J04
+L048,Kavya,F,Tier 2,81.8,Kannada,mid smartphone,stable,15,J05
+L049,Imran,M,Tier 2,72.5,Telugu,basic smartphone,daily data limit,15,J02
+L050,Meera,F,Tier 3,80.6,Hindi,own laptop,daily data limit,15,J07
+L051,Lakshmi,F,Tier 3,59.4,Kannada,basic smartphone,stable,15,J01
+L052,Basavaraj,M,Tier 1,66.8,Kannada,mid smartphone,stable,15,J03
+L053,Ritu,F,Tier 3,74.7,English,mid smartphone,daily data limit,15,J06
+L054,Rohan,M,Tier 3,56.0,English,own laptop,daily data limit,5,J06
+L055,Imran,M,Tier 3,63.9,English,own laptop,patchy,8,J04
+L056,Kavya,F,Tier 1,76.6,Kannada,basic smartphone,daily data limit,15,J01
+L057,Kunal,M,Tier 2,60.5,Kannada,basic smartphone,patchy,10,J03
+L058,Harpreet,M,Tier 2,66.8,Kannada,own laptop,patchy,5,J03
+L059,Lakshmi,F,Tier 1,60.2,Kannada,mid smartphone,patchy,8,J06
+L060,Shweta,F,Tier 2,67.7,English,basic smartphone,daily data limit,5,J06
+L061,Meera,F,Tier 2,69.5,English,own laptop,patchy,8,J08
+L062,Harpreet,M,Tier 2,90.6,Telugu,basic smartphone,daily data limit,8,J07
+L063,Vikram,M,Tier 3,69.8,Telugu,basic smartphone,daily data limit,5,J06
+L064,Meera,F,Tier 2,52.2,Kannada,mid smartphone,daily data limit,5,J02
+L065,Pooja,F,Tier 2,73.2,Hindi,basic smartphone,daily data limit,10,J06
+L066,Imran,M,Tier 2,71.1,Telugu,shared laptop,patchy,3,J02
+L067,Imran,M,Tier 2,59.6,Hindi,mid smartphone,patchy,15,J04
+L068,Vikram,M,Tier 3,67.7,Kannada,own laptop,patchy,3,J02
+L069,Kunal,M,Tier 1,73.9,English,mid smartphone,patchy,5,J05
+L070,Neha,F,Tier 2,63.3,Hindi,basic smartphone,stable,15,J05
+L071,Farhan,M,Tier 3,83.6,Kannada,basic smartphone,patchy,15,J08
+L072,Imran,M,Tier 3,63.7,Kannada,basic smartphone,daily data limit,5,J06
+L073,Basavaraj,M,Tier 2,62.3,Hindi,basic smartphone,patchy,5,J03
+L074,Ritu,F,Tier 3,63.3,English,basic smartphone,patchy,8,J08
+L075,Vikram,M,Tier 3,61.8,Hindi,shared laptop,daily data limit,10,J02
+L076,Zoya,F,Tier 3,69.3,Hindi,own laptop,patchy,3,J07
+L077,Basavaraj,M,Tier 2,69.1,English,shared laptop,patchy,3,J08
+L078,Manjunath,M,Tier 1,67.2,Telugu,shared laptop,patchy,5,J03
+L079,Rohan,M,Tier 3,82.5,Kannada,basic smartphone,daily data limit,15,J08
+L080,Basavaraj,M,Tier 2,64.8,Marathi,own laptop,daily data limit,10,J05
+L081,Suresh,M,Tier 3,71.6,Hindi,mid smartphone,daily data limit,15,J07
+L082,Rohan,M,Tier 3,58.5,Telugu,basic smartphone,stable,10,J03
+L083,Meera,F,Tier 3,68.6,Hindi,basic smartphone,patchy,15,J07
+L084,Shweta,F,Tier 3,75.4,English,basic smartphone,stable,15,J04
+L085,Manjunath,M,Tier 3,71.6,Marathi,basic smartphone,stable,15,J07
+L086,Asha,F,Tier 3,56.9,Telugu,shared laptop,stable,8,J02
+L087,Rohan,M,Tier 3,65.7,Marathi,shared laptop,patchy,3,J04
+L088,Arjun,M,Tier 3,64.9,Hindi,basic smartphone,patchy,3,J07
+L089,Imran,M,Tier 3,63.6,Kannada,basic smartphone,patchy,15,J01
+L090,Manjunath,M,Tier 3,57.5,Hindi,mid smartphone,patchy,3,J05
+L091,Imran,M,Tier 3,64.0,Telugu,shared laptop,daily data limit,15,J05
+L092,Pooja,F,Tier 3,68.2,Kannada,shared laptop,patchy,3,J02
+L093,Meera,F,Tier 3,49.1,Kannada,own laptop,patchy,15,J06
+L094,Kavya,F,Tier 2,65.6,Marathi,basic smartphone,stable,5,J08
+L095,Kavya,F,Tier 3,62.6,Telugu,mid smartphone,stable,5,J01
+L096,Zoya,F,Tier 2,66.2,Kannada,own laptop,patchy,5,J06
+L097,Manjunath,M,Tier 3,68.1,Telugu,own laptop,stable,10,J02
+L098,Zoya,F,Tier 3,77.6,English,mid smartphone,stable,3,J02
+L099,Arjun,M,Tier 2,52.4,Kannada,basic smartphone,patchy,10,J04
+L100,Rohan,M,Tier 3,69.8,Telugu,basic smartphone,daily data limit,15,J06
+L101,Harpreet,M,Tier 3,60.5,Telugu,mid smartphone,daily data limit,5,J05
+L102,Rohan,M,Tier 3,63.4,Hindi,mid smartphone,daily data limit,5,J08
+L103,Vikram,M,Tier 3,72.0,Kannada,shared laptop,daily data limit,10,J08
+L104,Asha,F,Tier 3,57.8,Kannada,basic smartphone,patchy,3,J04
+L105,Harpreet,M,Tier 2,63.4,Kannada,own laptop,patchy,3,J08
+L106,Meera,F,Tier 1,64.4,Telugu,shared laptop,patchy,15,J05
+L107,Lakshmi,F,Tier 3,61.8,Kannada,shared laptop,daily data limit,10,J07
+L108,Rohan,M,Tier 3,75.8,English,shared laptop,daily data limit,5,J01
+L109,Basavaraj,M,Tier 2,69.8,Hindi,basic smartphone,patchy,10,J04
+L110,Arjun,M,Tier 3,48,Kannada,mid smartphone,daily data limit,3,J06
+L111,Manjunath,M,Tier 3,51.0,Hindi,basic smartphone,daily data limit,8,J04
+L112,Meera,F,Tier 3,74.9,Kannada,basic smartphone,daily data limit,3,J03
+L113,Asha,F,Tier 3,75.0,Marathi,basic smartphone,daily data limit,5,J06
+L114,Lakshmi,F,Tier 3,67.0,Hindi,own laptop,daily data limit,10,J02
+L115,Shweta,F,Tier 2,76.2,English,basic smartphone,stable,15,J06
+L116,Ritu,F,Tier 3,63.9,English,shared laptop,patchy,8,J08
+L117,Lakshmi,F,Tier 2,65.4,English,shared laptop,daily data limit,10,J06
+L118,Divya,F,Tier 2,69.5,Kannada,basic smartphone,patchy,8,J06
+L119,Shweta,F,Tier 2,71.6,Kannada,mid smartphone,stable,3,J07
+L120,Suresh,M,Tier 2,62.5,Telugu,own laptop,daily data limit,15,J06

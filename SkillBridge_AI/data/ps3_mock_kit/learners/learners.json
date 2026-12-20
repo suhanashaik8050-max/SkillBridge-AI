@@ -1,0 +1,2938 @@
+[
+ {
+  "learner_id": "L001",
+  "first_name": "Rohan",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 79.1,
+  "preferred_language": "Marathi",
+  "device": "basic smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 3,
+  "target_role": "J04",
+  "claimed_skills": [
+   "S03",
+   "S06",
+   "S08",
+   "S11",
+   "S15",
+   "S17",
+   "S20",
+   "S24"
+  ],
+  "artefacts": [
+   "Built a 3-page website for my uncle's tailoring shop",
+   "Worked weekends at a mobile shop answering customers"
+  ]
+ },
+ {
+  "learner_id": "L002",
+  "first_name": "Kunal",
+  "gender": "M",
+  "college_tier": "Tier 1",
+  "marks_percent": 82.5,
+  "preferred_language": "Hindi",
+  "device": "basic smartphone",
+  "connectivity": "stable",
+  "weekly_hours_available": 8,
+  "target_role": "J01",
+  "claimed_skills": [
+   "S02",
+   "S04",
+   "S05",
+   "S06",
+   "S09",
+   "S10",
+   "S11",
+   "S24"
+  ],
+  "artefacts": [
+   "Tested my friend's app and wrote 20 bug reports",
+   "Built a quiz game in JavaScript"
+  ]
+ },
+ {
+  "learner_id": "L003",
+  "first_name": "Lakshmi",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 66.8,
+  "preferred_language": "English",
+  "device": "own laptop",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 15,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S03",
+   "S07",
+   "S10",
+   "S16",
+   "S19",
+   "S25"
+  ],
+  "artefacts": [
+   "Maintain a monthly expense tracker in Excel with charts",
+   "Write the notices and reports for our college club"
+  ]
+ },
+ {
+  "learner_id": "L004",
+  "first_name": "Lakshmi",
+  "gender": "F",
+  "college_tier": "Tier 2",
+  "marks_percent": 76.4,
+  "preferred_language": "Kannada",
+  "device": "mid smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 3,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S06",
+   "S16",
+   "S19",
+   "S21",
+   "S22",
+   "S26",
+   "S27"
+  ],
+  "artefacts": [
+   "Write the notices and reports for our college club"
+  ]
+ },
+ {
+  "learner_id": "L005",
+  "first_name": "Ritu",
+  "gender": "F",
+  "college_tier": "Tier 2",
+  "marks_percent": 55.2,
+  "preferred_language": "Hindi",
+  "device": "shared laptop",
+  "connectivity": "stable",
+  "weekly_hours_available": 3,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S02",
+   "S05",
+   "S07",
+   "S12",
+   "S17",
+   "S18",
+   "S30"
+  ],
+  "artefacts": [
+   "Made a small student-marks database and wrote queries to rank students",
+   "Built a quiz game in JavaScript"
+  ]
+ },
+ {
+  "learner_id": "L006",
+  "first_name": "Harpreet",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 71.5,
+  "preferred_language": "Hindi",
+  "device": "basic smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 15,
+  "target_role": "J08",
+  "claimed_skills": [
+   "S03",
+   "S06",
+   "S16",
+   "S17",
+   "S25",
+   "S31"
+  ],
+  "artefacts": [
+   "Built a 3-page website for my uncle's tailoring shop"
+  ]
+ },
+ {
+  "learner_id": "L007",
+  "first_name": "Farhan",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 78.3,
+  "preferred_language": "Hindi",
+  "device": "basic smartphone",
+  "connectivity": "stable",
+  "weekly_hours_available": 10,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S02",
+   "S03",
+   "S09",
+   "S14",
+   "S15",
+   "S18",
+   "S23"
+  ],
+  "artefacts": [
+   "Built a 3-page website for my uncle's tailoring shop",
+   "Tested my friend's app and wrote 20 bug reports"
+  ]
+ },
+ {
+  "learner_id": "L008",
+  "first_name": "Lakshmi",
+  "gender": "F",
+  "college_tier": "Tier 2",
+  "marks_percent": 72.7,
+  "preferred_language": "Hindi",
+  "device": "basic smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 3,
+  "target_role": "J01",
+  "claimed_skills": [
+   "S01",
+   "S08",
+   "S11",
+   "S12",
+   "S20",
+   "S30"
+  ],
+  "artefacts": [
+   "Wrote a Python script that sorts my class attendance sheets"
+  ]
+ },
+ {
+  "learner_id": "L009",
+  "first_name": "Vikram",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 52.9,
+  "preferred_language": "English",
+  "device": "basic smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 8,
+  "target_role": "J02",
+  "claimed_skills": [
+   "S03",
+   "S04",
+   "S06",
+   "S10",
+   "S24"
+  ],
+  "artefacts": [
+   "Built a 3-page website for my uncle's tailoring shop",
+   "Made a small student-marks database and wrote queries to rank students"
+  ]
+ },
+ {
+  "learner_id": "L010",
+  "first_name": "Harpreet",
+  "gender": "M",
+  "college_tier": "Tier 1",
+  "marks_percent": 52.8,
+  "preferred_language": "Hindi",
+  "device": "basic smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 3,
+  "target_role": "J05",
+  "claimed_skills": [
+   "S02",
+   "S07",
+   "S16",
+   "S19",
+   "S20",
+   "S21",
+   "S27"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript"
+  ]
+ },
+ {
+  "learner_id": "L011",
+  "first_name": "Vikram",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 68.0,
+  "preferred_language": "Marathi",
+  "device": "shared laptop",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 5,
+  "target_role": "J01",
+  "claimed_skills": [
+   "S04",
+   "S05",
+   "S10",
+   "S13",
+   "S14",
+   "S26",
+   "S27"
+  ],
+  "artefacts": [
+   "Maintain a monthly expense tracker in Excel with charts",
+   "Made charts of our village's rainfall data"
+  ]
+ },
+ {
+  "learner_id": "L012",
+  "first_name": "Meera",
+  "gender": "F",
+  "college_tier": "Tier 2",
+  "marks_percent": 57.6,
+  "preferred_language": "Hindi",
+  "device": "basic smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 5,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S03",
+   "S06",
+   "S07",
+   "S10",
+   "S12",
+   "S14",
+   "S24",
+   "S30"
+  ],
+  "artefacts": [
+   "Built a 3-page website for my uncle's tailoring shop",
+   "Maintain a monthly expense tracker in Excel with charts"
+  ]
+ },
+ {
+  "learner_id": "L013",
+  "first_name": "Basavaraj",
+  "gender": "M",
+  "college_tier": "Tier 2",
+  "marks_percent": 68.1,
+  "preferred_language": "Telugu",
+  "device": "shared laptop",
+  "connectivity": "stable",
+  "weekly_hours_available": 10,
+  "target_role": "J04",
+  "claimed_skills": [
+   "S04",
+   "S06",
+   "S07",
+   "S09",
+   "S13",
+   "S16",
+   "S17",
+   "S26"
+  ],
+  "artefacts": [
+   "Made charts of our village's rainfall data"
+  ]
+ },
+ {
+  "learner_id": "L014",
+  "first_name": "Neha",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 66.7,
+  "preferred_language": "Kannada",
+  "device": "mid smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 8,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S01",
+   "S09",
+   "S10",
+   "S22",
+   "S23",
+   "S24",
+   "S31"
+  ],
+  "artefacts": [
+   "Fixed the lab's printer and network issues for my college",
+   "Tested my friend's app and wrote 20 bug reports"
+  ]
+ },
+ {
+  "learner_id": "L015",
+  "first_name": "Manjunath",
+  "gender": "M",
+  "college_tier": "Tier 1",
+  "marks_percent": 69.4,
+  "preferred_language": "Kannada",
+  "device": "basic smartphone",
+  "connectivity": "stable",
+  "weekly_hours_available": 15,
+  "target_role": "J08",
+  "claimed_skills": [
+   "S02",
+   "S05",
+   "S06",
+   "S11",
+   "S32"
+  ],
+  "artefacts": [
+   "Wrote a Python script that sorts my class attendance sheets",
+   "Built a quiz game in JavaScript"
+  ]
+ },
+ {
+  "learner_id": "L016",
+  "first_name": "Zoya",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 69.0,
+  "preferred_language": "English",
+  "device": "basic smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 5,
+  "target_role": "J05",
+  "claimed_skills": [
+   "S04",
+   "S10",
+   "S13",
+   "S19",
+   "S22",
+   "S23",
+   "S26"
+  ],
+  "artefacts": [
+   "Maintain a monthly expense tracker in Excel with charts",
+   "Made charts of our village's rainfall data"
+  ]
+ },
+ {
+  "learner_id": "L017",
+  "first_name": "Suresh",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 65.9,
+  "preferred_language": "Hindi",
+  "device": "mid smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 15,
+  "target_role": "J03",
+  "claimed_skills": [
+   "S02",
+   "S04",
+   "S07",
+   "S10",
+   "S22",
+   "S29",
+   "S32"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript",
+   "Maintain a monthly expense tracker in Excel with charts"
+  ]
+ },
+ {
+  "learner_id": "L018",
+  "first_name": "Divya",
+  "gender": "F",
+  "college_tier": "Tier 2",
+  "marks_percent": 65.1,
+  "preferred_language": "Hindi",
+  "device": "basic smartphone",
+  "connectivity": "stable",
+  "weekly_hours_available": 10,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S02",
+   "S03",
+   "S06",
+   "S09",
+   "S13",
+   "S18",
+   "S19",
+   "S24"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript",
+   "Built a 3-page website for my uncle's tailoring shop"
+  ]
+ },
+ {
+  "learner_id": "L019",
+  "first_name": "Kunal",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 53.7,
+  "preferred_language": "Hindi",
+  "device": "mid smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 5,
+  "target_role": "J07",
+  "claimed_skills": [
+   "S01",
+   "S06",
+   "S09",
+   "S10",
+   "S14",
+   "S24",
+   "S27",
+   "S31"
+  ],
+  "artefacts": [
+   "Maintain a monthly expense tracker in Excel with charts",
+   "Worked weekends at a mobile shop answering customers"
+  ]
+ },
+ {
+  "learner_id": "L020",
+  "first_name": "Rohan",
+  "gender": "M",
+  "college_tier": "Tier 2",
+  "marks_percent": 63.3,
+  "preferred_language": "Kannada",
+  "device": "own laptop",
+  "connectivity": "stable",
+  "weekly_hours_available": 8,
+  "target_role": "J01",
+  "claimed_skills": [
+   "S06",
+   "S07",
+   "S09",
+   "S10",
+   "S12",
+   "S17",
+   "S22",
+   "S28"
+  ],
+  "artefacts": [
+   "Tested my friend's app and wrote 20 bug reports",
+   "Maintain a monthly expense tracker in Excel with charts"
+  ]
+ },
+ {
+  "learner_id": "L021",
+  "first_name": "Divya",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 64.6,
+  "preferred_language": "Hindi",
+  "device": "basic smartphone",
+  "connectivity": "stable",
+  "weekly_hours_available": 3,
+  "target_role": "J03",
+  "claimed_skills": [
+   "S04",
+   "S06",
+   "S12",
+   "S16",
+   "S17",
+   "S20"
+  ],
+  "artefacts": [
+   "Built a 3-page website for my uncle's tailoring shop",
+   "Write the notices and reports for our college club"
+  ]
+ },
+ {
+  "learner_id": "L022",
+  "first_name": "Rohan",
+  "gender": "M",
+  "college_tier": "Tier 2",
+  "marks_percent": 67.9,
+  "preferred_language": "Kannada",
+  "device": "mid smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 3,
+  "target_role": "J04",
+  "claimed_skills": [
+   "S06",
+   "S07",
+   "S13",
+   "S14",
+   "S19",
+   "S21",
+   "S28"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript"
+  ]
+ },
+ {
+  "learner_id": "L023",
+  "first_name": "Shweta",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 54.6,
+  "preferred_language": "English",
+  "device": "mid smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 5,
+  "target_role": "J01",
+  "claimed_skills": [
+   "S01",
+   "S04",
+   "S06",
+   "S11",
+   "S25",
+   "S32"
+  ],
+  "artefacts": [
+   "Wrote a Python script that sorts my class attendance sheets",
+   "Built a 3-page website for my uncle's tailoring shop"
+  ]
+ },
+ {
+  "learner_id": "L024",
+  "first_name": "Arjun",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 62.2,
+  "preferred_language": "English",
+  "device": "own laptop",
+  "connectivity": "patchy",
+  "weekly_hours_available": 3,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S03",
+   "S05",
+   "S06",
+   "S09",
+   "S15",
+   "S20",
+   "S21"
+  ],
+  "artefacts": [
+   "Built a 3-page website for my uncle's tailoring shop",
+   "Made a small student-marks database and wrote queries to rank students"
+  ]
+ },
+ {
+  "learner_id": "L025",
+  "first_name": "Arjun",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 77.0,
+  "preferred_language": "Marathi",
+  "device": "basic smartphone",
+  "connectivity": "stable",
+  "weekly_hours_available": 10,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S06",
+   "S13",
+   "S16",
+   "S25",
+   "S28",
+   "S29",
+   "S30",
+   "S31"
+  ],
+  "artefacts": [
+   "Made charts of our village's rainfall data",
+   "Write the notices and reports for our college club"
+  ]
+ },
+ {
+  "learner_id": "L026",
+  "first_name": "Manjunath",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 56.1,
+  "preferred_language": "Hindi",
+  "device": "mid smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 15,
+  "target_role": "J01",
+  "claimed_skills": [
+   "S03",
+   "S09",
+   "S10",
+   "S11",
+   "S27",
+   "S32"
+  ],
+  "artefacts": [
+   "Tested my friend's app and wrote 20 bug reports",
+   "Maintain a monthly expense tracker in Excel with charts"
+  ]
+ },
+ {
+  "learner_id": "L027",
+  "first_name": "Meera",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 59.7,
+  "preferred_language": "Telugu",
+  "device": "basic smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 15,
+  "target_role": "J01",
+  "claimed_skills": [
+   "S01",
+   "S04",
+   "S05",
+   "S08",
+   "S11",
+   "S15",
+   "S18"
+  ],
+  "artefacts": [
+   "Made a small student-marks database and wrote queries to rank students"
+  ]
+ },
+ {
+  "learner_id": "L028",
+  "first_name": "Neha",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 70.5,
+  "preferred_language": "Hindi",
+  "device": "shared laptop",
+  "connectivity": "patchy",
+  "weekly_hours_available": 10,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S01",
+   "S04",
+   "S06",
+   "S09",
+   "S16",
+   "S18",
+   "S28",
+   "S31"
+  ],
+  "artefacts": [
+   "Write the notices and reports for our college club"
+  ]
+ },
+ {
+  "learner_id": "L029",
+  "first_name": "Kavya",
+  "gender": "F",
+  "college_tier": "Tier 1",
+  "marks_percent": 69.7,
+  "preferred_language": "Kannada",
+  "device": "mid smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 10,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S01",
+   "S02",
+   "S03",
+   "S10",
+   "S12",
+   "S20",
+   "S23"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript",
+   "Fixed the lab's printer and network issues for my college"
+  ]
+ },
+ {
+  "learner_id": "L030",
+  "first_name": "Kavya",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 57.3,
+  "preferred_language": "Kannada",
+  "device": "mid smartphone",
+  "connectivity": "stable",
+  "weekly_hours_available": 8,
+  "target_role": "J03",
+  "claimed_skills": [
+   "S13",
+   "S17",
+   "S18",
+   "S19",
+   "S24",
+   "S31"
+  ],
+  "artefacts": [
+   "Tested my friend's app and wrote 20 bug reports",
+   "Built a quiz game in JavaScript"
+  ]
+ },
+ {
+  "learner_id": "L031",
+  "first_name": "Asha",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 51.9,
+  "preferred_language": "Kannada",
+  "device": "basic smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 5,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S02",
+   "S03",
+   "S05",
+   "S08",
+   "S11",
+   "S12",
+   "S13"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript",
+   "Built a 3-page website for my uncle's tailoring shop"
+  ]
+ },
+ {
+  "learner_id": "L032",
+  "first_name": "Imran",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 75.3,
+  "preferred_language": "English",
+  "device": "shared laptop",
+  "connectivity": "patchy",
+  "weekly_hours_available": 5,
+  "target_role": "J04",
+  "claimed_skills": [
+   "S07",
+   "S09",
+   "S13",
+   "S18",
+   "S23",
+   "S24"
+  ],
+  "artefacts": [
+   "Tested my friend's app and wrote 20 bug reports",
+   "Made charts of our village's rainfall data"
+  ]
+ },
+ {
+  "learner_id": "L033",
+  "first_name": "Harpreet",
+  "gender": "M",
+  "college_tier": "Tier 2",
+  "marks_percent": 60.8,
+  "preferred_language": "English",
+  "device": "shared laptop",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 3,
+  "target_role": "J05",
+  "claimed_skills": [
+   "S02",
+   "S03",
+   "S07",
+   "S11",
+   "S31"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript"
+  ]
+ },
+ {
+  "learner_id": "L034",
+  "first_name": "Suresh",
+  "gender": "M",
+  "college_tier": "Tier 2",
+  "marks_percent": 51.0,
+  "preferred_language": "English",
+  "device": "basic smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 8,
+  "target_role": "J01",
+  "claimed_skills": [
+   "S01",
+   "S04",
+   "S05",
+   "S24",
+   "S25",
+   "S27",
+   "S29",
+   "S31"
+  ],
+  "artefacts": [
+   "Wrote a Python script that sorts my class attendance sheets"
+  ]
+ },
+ {
+  "learner_id": "L035",
+  "first_name": "Kavya",
+  "gender": "F",
+  "college_tier": "Tier 2",
+  "marks_percent": 65.7,
+  "preferred_language": "English",
+  "device": "basic smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 8,
+  "target_role": "J08",
+  "claimed_skills": [
+   "S01",
+   "S04",
+   "S06",
+   "S11",
+   "S18",
+   "S20",
+   "S23",
+   "S26"
+  ],
+  "artefacts": [
+   "Wrote a Python script that sorts my class attendance sheets",
+   "Fixed the lab's printer and network issues for my college"
+  ]
+ },
+ {
+  "learner_id": "L036",
+  "first_name": "Farhan",
+  "gender": "M",
+  "college_tier": "Tier 1",
+  "marks_percent": 66.3,
+  "preferred_language": "English",
+  "device": "shared laptop",
+  "connectivity": "stable",
+  "weekly_hours_available": 3,
+  "target_role": "J08",
+  "claimed_skills": [
+   "S01",
+   "S04",
+   "S07",
+   "S09",
+   "S20",
+   "S28",
+   "S31"
+  ],
+  "artefacts": [
+   "Tested my friend's app and wrote 20 bug reports",
+   "Wrote a Python script that sorts my class attendance sheets"
+  ]
+ },
+ {
+  "learner_id": "L037",
+  "first_name": "Ritu",
+  "gender": "F",
+  "college_tier": "Tier 1",
+  "marks_percent": 67.3,
+  "preferred_language": "Kannada",
+  "device": "shared laptop",
+  "connectivity": "stable",
+  "weekly_hours_available": 8,
+  "target_role": "J02",
+  "claimed_skills": [
+   "S01",
+   "S05",
+   "S06",
+   "S08",
+   "S09",
+   "S12",
+   "S14",
+   "S23"
+  ],
+  "artefacts": [
+   "No projects listed"
+  ]
+ },
+ {
+  "learner_id": "L038",
+  "first_name": "Pooja",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 61.7,
+  "preferred_language": "Kannada",
+  "device": "basic smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 3,
+  "target_role": "J08",
+  "claimed_skills": [
+   "S01",
+   "S02",
+   "S05",
+   "S08",
+   "S10",
+   "S13",
+   "S14",
+   "S17"
+  ],
+  "artefacts": [
+   "Maintain a monthly expense tracker in Excel with charts",
+   "Made charts of our village's rainfall data"
+  ]
+ },
+ {
+  "learner_id": "L039",
+  "first_name": "Manjunath",
+  "gender": "M",
+  "college_tier": "Tier 2",
+  "marks_percent": 48,
+  "preferred_language": "English",
+  "device": "basic smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 15,
+  "target_role": "J03",
+  "claimed_skills": [
+   "S02",
+   "S04",
+   "S09",
+   "S13",
+   "S14",
+   "S19"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript",
+   "Tested my friend's app and wrote 20 bug reports"
+  ]
+ },
+ {
+  "learner_id": "L040",
+  "first_name": "Vikram",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 70.8,
+  "preferred_language": "Hindi",
+  "device": "basic smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 8,
+  "target_role": "J03",
+  "claimed_skills": [
+   "S03",
+   "S04",
+   "S06",
+   "S09",
+   "S11",
+   "S12",
+   "S26"
+  ],
+  "artefacts": [
+   "Built a 3-page website for my uncle's tailoring shop",
+   "Tested my friend's app and wrote 20 bug reports"
+  ]
+ },
+ {
+  "learner_id": "L041",
+  "first_name": "Arjun",
+  "gender": "M",
+  "college_tier": "Tier 2",
+  "marks_percent": 72.5,
+  "preferred_language": "Telugu",
+  "device": "own laptop",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 10,
+  "target_role": "J02",
+  "claimed_skills": [
+   "S02",
+   "S11",
+   "S14",
+   "S25",
+   "S26",
+   "S27",
+   "S30"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript"
+  ]
+ },
+ {
+  "learner_id": "L042",
+  "first_name": "Neha",
+  "gender": "F",
+  "college_tier": "Tier 1",
+  "marks_percent": 74.8,
+  "preferred_language": "English",
+  "device": "basic smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 8,
+  "target_role": "J03",
+  "claimed_skills": [
+   "S10",
+   "S20",
+   "S26",
+   "S30"
+  ],
+  "artefacts": [
+   "Maintain a monthly expense tracker in Excel with charts"
+  ]
+ },
+ {
+  "learner_id": "L043",
+  "first_name": "Kunal",
+  "gender": "M",
+  "college_tier": "Tier 2",
+  "marks_percent": 55.6,
+  "preferred_language": "Kannada",
+  "device": "own laptop",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 3,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S04",
+   "S06",
+   "S08",
+   "S09",
+   "S10",
+   "S21"
+  ],
+  "artefacts": [
+   "Tested my friend's app and wrote 20 bug reports",
+   "Maintain a monthly expense tracker in Excel with charts"
+  ]
+ },
+ {
+  "learner_id": "L044",
+  "first_name": "Pooja",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 65.9,
+  "preferred_language": "Kannada",
+  "device": "basic smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 3,
+  "target_role": "J01",
+  "claimed_skills": [
+   "S02",
+   "S05",
+   "S10",
+   "S12",
+   "S13",
+   "S18",
+   "S29"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript",
+   "Maintain a monthly expense tracker in Excel with charts"
+  ]
+ },
+ {
+  "learner_id": "L045",
+  "first_name": "Basavaraj",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 59.6,
+  "preferred_language": "English",
+  "device": "basic smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 3,
+  "target_role": "J03",
+  "claimed_skills": [
+   "S02",
+   "S04",
+   "S05",
+   "S06",
+   "S15",
+   "S31",
+   "S32"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript",
+   "Made a small student-marks database and wrote queries to rank students"
+  ]
+ },
+ {
+  "learner_id": "L046",
+  "first_name": "Imran",
+  "gender": "M",
+  "college_tier": "Tier 2",
+  "marks_percent": 58.5,
+  "preferred_language": "Kannada",
+  "device": "own laptop",
+  "connectivity": "patchy",
+  "weekly_hours_available": 5,
+  "target_role": "J07",
+  "claimed_skills": [
+   "S02",
+   "S04",
+   "S06",
+   "S17",
+   "S25",
+   "S26",
+   "S27",
+   "S31"
+  ],
+  "artefacts": [
+   "No projects listed"
+  ]
+ },
+ {
+  "learner_id": "L047",
+  "first_name": "Zoya",
+  "gender": "F",
+  "college_tier": "Tier 1",
+  "marks_percent": 65.9,
+  "preferred_language": "Kannada",
+  "device": "mid smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 3,
+  "target_role": "J04",
+  "claimed_skills": [
+   "S04",
+   "S11",
+   "S14",
+   "S16",
+   "S17",
+   "S21",
+   "S31"
+  ],
+  "artefacts": [
+   "Write the notices and reports for our college club"
+  ]
+ },
+ {
+  "learner_id": "L048",
+  "first_name": "Kavya",
+  "gender": "F",
+  "college_tier": "Tier 2",
+  "marks_percent": 81.8,
+  "preferred_language": "Kannada",
+  "device": "mid smartphone",
+  "connectivity": "stable",
+  "weekly_hours_available": 15,
+  "target_role": "J05",
+  "claimed_skills": [
+   "S01",
+   "S02",
+   "S05",
+   "S07",
+   "S10",
+   "S30",
+   "S31"
+  ],
+  "artefacts": [
+   "Made a small student-marks database and wrote queries to rank students",
+   "Maintain a monthly expense tracker in Excel with charts"
+  ]
+ },
+ {
+  "learner_id": "L049",
+  "first_name": "Imran",
+  "gender": "M",
+  "college_tier": "Tier 2",
+  "marks_percent": 72.5,
+  "preferred_language": "Telugu",
+  "device": "basic smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 15,
+  "target_role": "J02",
+  "claimed_skills": [
+   "S02",
+   "S03",
+   "S06",
+   "S07",
+   "S22",
+   "S24",
+   "S32"
+  ],
+  "artefacts": [
+   "Made a small student-marks database and wrote queries to rank students",
+   "Built a quiz game in JavaScript"
+  ]
+ },
+ {
+  "learner_id": "L050",
+  "first_name": "Meera",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 80.6,
+  "preferred_language": "Hindi",
+  "device": "own laptop",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 15,
+  "target_role": "J07",
+  "claimed_skills": [
+   "S04",
+   "S05",
+   "S06",
+   "S08",
+   "S11",
+   "S27",
+   "S30"
+  ],
+  "artefacts": [
+   "Built a 3-page website for my uncle's tailoring shop",
+   "Made a small student-marks database and wrote queries to rank students"
+  ]
+ },
+ {
+  "learner_id": "L051",
+  "first_name": "Lakshmi",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 59.4,
+  "preferred_language": "Kannada",
+  "device": "basic smartphone",
+  "connectivity": "stable",
+  "weekly_hours_available": 15,
+  "target_role": "J01",
+  "claimed_skills": [
+   "S06",
+   "S11",
+   "S14",
+   "S31"
+  ],
+  "artefacts": [
+   "Made a small student-marks database and wrote queries to rank students"
+  ]
+ },
+ {
+  "learner_id": "L052",
+  "first_name": "Basavaraj",
+  "gender": "M",
+  "college_tier": "Tier 1",
+  "marks_percent": 66.8,
+  "preferred_language": "Kannada",
+  "device": "mid smartphone",
+  "connectivity": "stable",
+  "weekly_hours_available": 15,
+  "target_role": "J03",
+  "claimed_skills": [
+   "S01",
+   "S02",
+   "S03",
+   "S09",
+   "S10",
+   "S12",
+   "S27"
+  ],
+  "artefacts": [
+   "Wrote a Python script that sorts my class attendance sheets"
+  ]
+ },
+ {
+  "learner_id": "L053",
+  "first_name": "Ritu",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 74.7,
+  "preferred_language": "English",
+  "device": "mid smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 15,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S02",
+   "S05",
+   "S09",
+   "S11",
+   "S12",
+   "S14"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript",
+   "Made a small student-marks database and wrote queries to rank students"
+  ]
+ },
+ {
+  "learner_id": "L054",
+  "first_name": "Rohan",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 56.0,
+  "preferred_language": "English",
+  "device": "own laptop",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 5,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S01",
+   "S02",
+   "S07",
+   "S12",
+   "S24",
+   "S27",
+   "S28",
+   "S32"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript",
+   "Worked weekends at a mobile shop answering customers"
+  ]
+ },
+ {
+  "learner_id": "L055",
+  "first_name": "Imran",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 63.9,
+  "preferred_language": "English",
+  "device": "own laptop",
+  "connectivity": "patchy",
+  "weekly_hours_available": 8,
+  "target_role": "J04",
+  "claimed_skills": [
+   "S01",
+   "S02",
+   "S03",
+   "S08",
+   "S17",
+   "S19"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript",
+   "Wrote a Python script that sorts my class attendance sheets"
+  ]
+ },
+ {
+  "learner_id": "L056",
+  "first_name": "Kavya",
+  "gender": "F",
+  "college_tier": "Tier 1",
+  "marks_percent": 76.6,
+  "preferred_language": "Kannada",
+  "device": "basic smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 15,
+  "target_role": "J01",
+  "claimed_skills": [
+   "S04",
+   "S06",
+   "S07",
+   "S08",
+   "S09",
+   "S10",
+   "S11"
+  ],
+  "artefacts": [
+   "Tested my friend's app and wrote 20 bug reports"
+  ]
+ },
+ {
+  "learner_id": "L057",
+  "first_name": "Kunal",
+  "gender": "M",
+  "college_tier": "Tier 2",
+  "marks_percent": 60.5,
+  "preferred_language": "Kannada",
+  "device": "basic smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 10,
+  "target_role": "J03",
+  "claimed_skills": [
+   "S01",
+   "S03",
+   "S06",
+   "S12",
+   "S15",
+   "S24",
+   "S29"
+  ],
+  "artefacts": [
+   "No projects listed"
+  ]
+ },
+ {
+  "learner_id": "L058",
+  "first_name": "Harpreet",
+  "gender": "M",
+  "college_tier": "Tier 2",
+  "marks_percent": 66.8,
+  "preferred_language": "Kannada",
+  "device": "own laptop",
+  "connectivity": "patchy",
+  "weekly_hours_available": 5,
+  "target_role": "J03",
+  "claimed_skills": [
+   "S01",
+   "S05",
+   "S08",
+   "S09",
+   "S13",
+   "S23"
+  ],
+  "artefacts": [
+   "Made a small student-marks database and wrote queries to rank students",
+   "Made charts of our village's rainfall data"
+  ]
+ },
+ {
+  "learner_id": "L059",
+  "first_name": "Lakshmi",
+  "gender": "F",
+  "college_tier": "Tier 1",
+  "marks_percent": 60.2,
+  "preferred_language": "Kannada",
+  "device": "mid smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 8,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S06",
+   "S07",
+   "S10",
+   "S11",
+   "S13",
+   "S19",
+   "S31"
+  ],
+  "artefacts": [
+   "Tested my friend's app and wrote 20 bug reports",
+   "Made charts of our village's rainfall data"
+  ]
+ },
+ {
+  "learner_id": "L060",
+  "first_name": "Shweta",
+  "gender": "F",
+  "college_tier": "Tier 2",
+  "marks_percent": 67.7,
+  "preferred_language": "English",
+  "device": "basic smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 5,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S02",
+   "S04",
+   "S05",
+   "S06",
+   "S08",
+   "S14"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript",
+   "Built a 3-page website for my uncle's tailoring shop"
+  ]
+ },
+ {
+  "learner_id": "L061",
+  "first_name": "Meera",
+  "gender": "F",
+  "college_tier": "Tier 2",
+  "marks_percent": 69.5,
+  "preferred_language": "English",
+  "device": "own laptop",
+  "connectivity": "patchy",
+  "weekly_hours_available": 8,
+  "target_role": "J08",
+  "claimed_skills": [
+   "S02",
+   "S04",
+   "S05",
+   "S06",
+   "S08",
+   "S15",
+   "S27",
+   "S30"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript",
+   "Made a small student-marks database and wrote queries to rank students"
+  ]
+ },
+ {
+  "learner_id": "L062",
+  "first_name": "Harpreet",
+  "gender": "M",
+  "college_tier": "Tier 2",
+  "marks_percent": 90.6,
+  "preferred_language": "Telugu",
+  "device": "basic smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 8,
+  "target_role": "J07",
+  "claimed_skills": [
+   "S04",
+   "S05",
+   "S08",
+   "S30"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript",
+   "Built a 3-page website for my uncle's tailoring shop"
+  ]
+ },
+ {
+  "learner_id": "L063",
+  "first_name": "Vikram",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 69.8,
+  "preferred_language": "Telugu",
+  "device": "basic smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 5,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S03",
+   "S04",
+   "S05",
+   "S07",
+   "S08",
+   "S21",
+   "S31"
+  ],
+  "artefacts": [
+   "Built a 3-page website for my uncle's tailoring shop",
+   "Made a small student-marks database and wrote queries to rank students"
+  ]
+ },
+ {
+  "learner_id": "L064",
+  "first_name": "Meera",
+  "gender": "F",
+  "college_tier": "Tier 2",
+  "marks_percent": 52.2,
+  "preferred_language": "Kannada",
+  "device": "mid smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 5,
+  "target_role": "J02",
+  "claimed_skills": [
+   "S01",
+   "S04",
+   "S05",
+   "S06",
+   "S09",
+   "S21",
+   "S24",
+   "S32"
+  ],
+  "artefacts": [
+   "Worked weekends at a mobile shop answering customers",
+   "Wrote a Python script that sorts my class attendance sheets"
+  ]
+ },
+ {
+  "learner_id": "L065",
+  "first_name": "Pooja",
+  "gender": "F",
+  "college_tier": "Tier 2",
+  "marks_percent": 73.2,
+  "preferred_language": "Hindi",
+  "device": "basic smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 10,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S06",
+   "S07",
+   "S16",
+   "S19",
+   "S31",
+   "S32"
+  ],
+  "artefacts": [
+   "Write the notices and reports for our college club"
+  ]
+ },
+ {
+  "learner_id": "L066",
+  "first_name": "Imran",
+  "gender": "M",
+  "college_tier": "Tier 2",
+  "marks_percent": 71.1,
+  "preferred_language": "Telugu",
+  "device": "shared laptop",
+  "connectivity": "patchy",
+  "weekly_hours_available": 3,
+  "target_role": "J02",
+  "claimed_skills": [
+   "S01",
+   "S02",
+   "S04",
+   "S07",
+   "S08",
+   "S28"
+  ],
+  "artefacts": [
+   "Wrote a Python script that sorts my class attendance sheets",
+   "Built a quiz game in JavaScript"
+  ]
+ },
+ {
+  "learner_id": "L067",
+  "first_name": "Imran",
+  "gender": "M",
+  "college_tier": "Tier 2",
+  "marks_percent": 59.6,
+  "preferred_language": "Hindi",
+  "device": "mid smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 15,
+  "target_role": "J04",
+  "claimed_skills": [
+   "S02",
+   "S05",
+   "S07",
+   "S10",
+   "S14",
+   "S16",
+   "S18",
+   "S24"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript",
+   "Maintain a monthly expense tracker in Excel with charts"
+  ]
+ },
+ {
+  "learner_id": "L068",
+  "first_name": "Vikram",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 67.7,
+  "preferred_language": "Kannada",
+  "device": "own laptop",
+  "connectivity": "patchy",
+  "weekly_hours_available": 3,
+  "target_role": "J02",
+  "claimed_skills": [
+   "S08",
+   "S16",
+   "S19",
+   "S20",
+   "S22",
+   "S24",
+   "S32"
+  ],
+  "artefacts": [
+   "Write the notices and reports for our college club",
+   "Worked weekends at a mobile shop answering customers"
+  ]
+ },
+ {
+  "learner_id": "L069",
+  "first_name": "Kunal",
+  "gender": "M",
+  "college_tier": "Tier 1",
+  "marks_percent": 73.9,
+  "preferred_language": "English",
+  "device": "mid smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 5,
+  "target_role": "J05",
+  "claimed_skills": [
+   "S03",
+   "S05",
+   "S07",
+   "S09",
+   "S14",
+   "S25",
+   "S26"
+  ],
+  "artefacts": [
+   "Built a 3-page website for my uncle's tailoring shop",
+   "Made a small student-marks database and wrote queries to rank students"
+  ]
+ },
+ {
+  "learner_id": "L070",
+  "first_name": "Neha",
+  "gender": "F",
+  "college_tier": "Tier 2",
+  "marks_percent": 63.3,
+  "preferred_language": "Hindi",
+  "device": "basic smartphone",
+  "connectivity": "stable",
+  "weekly_hours_available": 15,
+  "target_role": "J05",
+  "claimed_skills": [
+   "S01",
+   "S10",
+   "S12",
+   "S13",
+   "S21",
+   "S22"
+  ],
+  "artefacts": [
+   "Wrote a Python script that sorts my class attendance sheets",
+   "Maintain a monthly expense tracker in Excel with charts"
+  ]
+ },
+ {
+  "learner_id": "L071",
+  "first_name": "Farhan",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 83.6,
+  "preferred_language": "Kannada",
+  "device": "basic smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 15,
+  "target_role": "J08",
+  "claimed_skills": [
+   "S11",
+   "S15",
+   "S16",
+   "S17",
+   "S21",
+   "S28",
+   "S32"
+  ],
+  "artefacts": [
+   "Write the notices and reports for our college club"
+  ]
+ },
+ {
+  "learner_id": "L072",
+  "first_name": "Imran",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 63.7,
+  "preferred_language": "Kannada",
+  "device": "basic smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 5,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S06",
+   "S21",
+   "S22",
+   "S29"
+  ],
+  "artefacts": [
+   "No projects listed"
+  ]
+ },
+ {
+  "learner_id": "L073",
+  "first_name": "Basavaraj",
+  "gender": "M",
+  "college_tier": "Tier 2",
+  "marks_percent": 62.3,
+  "preferred_language": "Hindi",
+  "device": "basic smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 5,
+  "target_role": "J03",
+  "claimed_skills": [
+   "S04",
+   "S08",
+   "S11",
+   "S14",
+   "S19",
+   "S20"
+  ],
+  "artefacts": [
+   "No projects listed"
+  ]
+ },
+ {
+  "learner_id": "L074",
+  "first_name": "Ritu",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 63.3,
+  "preferred_language": "English",
+  "device": "basic smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 8,
+  "target_role": "J08",
+  "claimed_skills": [
+   "S03",
+   "S04",
+   "S05",
+   "S06",
+   "S07",
+   "S09",
+   "S31"
+  ],
+  "artefacts": [
+   "Built a 3-page website for my uncle's tailoring shop",
+   "Made a small student-marks database and wrote queries to rank students"
+  ]
+ },
+ {
+  "learner_id": "L075",
+  "first_name": "Vikram",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 61.8,
+  "preferred_language": "Hindi",
+  "device": "shared laptop",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 10,
+  "target_role": "J02",
+  "claimed_skills": [
+   "S10",
+   "S13",
+   "S14",
+   "S19",
+   "S21",
+   "S22",
+   "S24"
+  ],
+  "artefacts": [
+   "Maintain a monthly expense tracker in Excel with charts",
+   "Made charts of our village's rainfall data"
+  ]
+ },
+ {
+  "learner_id": "L076",
+  "first_name": "Zoya",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 69.3,
+  "preferred_language": "Hindi",
+  "device": "own laptop",
+  "connectivity": "patchy",
+  "weekly_hours_available": 3,
+  "target_role": "J07",
+  "claimed_skills": [
+   "S05",
+   "S06",
+   "S08",
+   "S11",
+   "S19",
+   "S21",
+   "S30"
+  ],
+  "artefacts": [
+   "Made a small student-marks database and wrote queries to rank students"
+  ]
+ },
+ {
+  "learner_id": "L077",
+  "first_name": "Basavaraj",
+  "gender": "M",
+  "college_tier": "Tier 2",
+  "marks_percent": 69.1,
+  "preferred_language": "English",
+  "device": "shared laptop",
+  "connectivity": "patchy",
+  "weekly_hours_available": 3,
+  "target_role": "J08",
+  "claimed_skills": [
+   "S01",
+   "S04",
+   "S08",
+   "S09",
+   "S14",
+   "S27"
+  ],
+  "artefacts": [
+   "Tested my friend's app and wrote 20 bug reports",
+   "Write the notices and reports for our college club"
+  ]
+ },
+ {
+  "learner_id": "L078",
+  "first_name": "Manjunath",
+  "gender": "M",
+  "college_tier": "Tier 1",
+  "marks_percent": 67.2,
+  "preferred_language": "Telugu",
+  "device": "shared laptop",
+  "connectivity": "patchy",
+  "weekly_hours_available": 5,
+  "target_role": "J03",
+  "claimed_skills": [
+   "S01",
+   "S05",
+   "S11",
+   "S13",
+   "S16",
+   "S20",
+   "S21",
+   "S32"
+  ],
+  "artefacts": [
+   "Made a small student-marks database and wrote queries to rank students",
+   "Made charts of our village's rainfall data"
+  ]
+ },
+ {
+  "learner_id": "L079",
+  "first_name": "Rohan",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 82.5,
+  "preferred_language": "Kannada",
+  "device": "basic smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 15,
+  "target_role": "J08",
+  "claimed_skills": [
+   "S01",
+   "S02",
+   "S03",
+   "S05",
+   "S12",
+   "S27",
+   "S32"
+  ],
+  "artefacts": [
+   "Built a 3-page website for my uncle's tailoring shop",
+   "Wrote a Python script that sorts my class attendance sheets"
+  ]
+ },
+ {
+  "learner_id": "L080",
+  "first_name": "Basavaraj",
+  "gender": "M",
+  "college_tier": "Tier 2",
+  "marks_percent": 64.8,
+  "preferred_language": "Marathi",
+  "device": "own laptop",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 10,
+  "target_role": "J05",
+  "claimed_skills": [
+   "S06",
+   "S11",
+   "S22",
+   "S25",
+   "S27",
+   "S31"
+  ],
+  "artefacts": [
+   "No projects listed"
+  ]
+ },
+ {
+  "learner_id": "L081",
+  "first_name": "Suresh",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 71.6,
+  "preferred_language": "Hindi",
+  "device": "mid smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 15,
+  "target_role": "J07",
+  "claimed_skills": [
+   "S02",
+   "S05",
+   "S08",
+   "S12",
+   "S24",
+   "S31"
+  ],
+  "artefacts": [
+   "Made a small student-marks database and wrote queries to rank students",
+   "Worked weekends at a mobile shop answering customers"
+  ]
+ },
+ {
+  "learner_id": "L082",
+  "first_name": "Rohan",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 58.5,
+  "preferred_language": "Telugu",
+  "device": "basic smartphone",
+  "connectivity": "stable",
+  "weekly_hours_available": 10,
+  "target_role": "J03",
+  "claimed_skills": [
+   "S04",
+   "S05",
+   "S10",
+   "S12",
+   "S14",
+   "S15",
+   "S28"
+  ],
+  "artefacts": [
+   "Made a small student-marks database and wrote queries to rank students",
+   "Maintain a monthly expense tracker in Excel with charts"
+  ]
+ },
+ {
+  "learner_id": "L083",
+  "first_name": "Meera",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 68.6,
+  "preferred_language": "Hindi",
+  "device": "basic smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 15,
+  "target_role": "J07",
+  "claimed_skills": [
+   "S01",
+   "S05",
+   "S08",
+   "S16",
+   "S19",
+   "S31"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript",
+   "Write the notices and reports for our college club"
+  ]
+ },
+ {
+  "learner_id": "L084",
+  "first_name": "Shweta",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 75.4,
+  "preferred_language": "English",
+  "device": "basic smartphone",
+  "connectivity": "stable",
+  "weekly_hours_available": 15,
+  "target_role": "J04",
+  "claimed_skills": [
+   "S05",
+   "S06",
+   "S08",
+   "S10",
+   "S20",
+   "S26"
+  ],
+  "artefacts": [
+   "Wrote a Python script that sorts my class attendance sheets",
+   "Tested my friend's app and wrote 20 bug reports"
+  ]
+ },
+ {
+  "learner_id": "L085",
+  "first_name": "Manjunath",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 71.6,
+  "preferred_language": "Marathi",
+  "device": "basic smartphone",
+  "connectivity": "stable",
+  "weekly_hours_available": 15,
+  "target_role": "J07",
+  "claimed_skills": [
+   "S10",
+   "S11",
+   "S12",
+   "S13",
+   "S15",
+   "S18"
+  ],
+  "artefacts": [
+   "Wrote a Python script that sorts my class attendance sheets",
+   "Maintain a monthly expense tracker in Excel with charts"
+  ]
+ },
+ {
+  "learner_id": "L086",
+  "first_name": "Asha",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 56.9,
+  "preferred_language": "Telugu",
+  "device": "shared laptop",
+  "connectivity": "stable",
+  "weekly_hours_available": 8,
+  "target_role": "J02",
+  "claimed_skills": [
+   "S03",
+   "S04",
+   "S07",
+   "S09",
+   "S10",
+   "S13",
+   "S22",
+   "S27"
+  ],
+  "artefacts": [
+   "Tested my friend's app and wrote 20 bug reports",
+   "Maintain a monthly expense tracker in Excel with charts"
+  ]
+ },
+ {
+  "learner_id": "L087",
+  "first_name": "Rohan",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 65.7,
+  "preferred_language": "Marathi",
+  "device": "shared laptop",
+  "connectivity": "patchy",
+  "weekly_hours_available": 3,
+  "target_role": "J04",
+  "claimed_skills": [
+   "S02",
+   "S16",
+   "S19",
+   "S22",
+   "S27"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript",
+   "Write the notices and reports for our college club"
+  ]
+ },
+ {
+  "learner_id": "L088",
+  "first_name": "Arjun",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 64.9,
+  "preferred_language": "Hindi",
+  "device": "basic smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 3,
+  "target_role": "J07",
+  "claimed_skills": [
+   "S01",
+   "S08",
+   "S09",
+   "S13",
+   "S15",
+   "S16",
+   "S31",
+   "S32"
+  ],
+  "artefacts": [
+   "Tested my friend's app and wrote 20 bug reports",
+   "Write the notices and reports for our college club"
+  ]
+ },
+ {
+  "learner_id": "L089",
+  "first_name": "Imran",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 63.6,
+  "preferred_language": "Kannada",
+  "device": "basic smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 15,
+  "target_role": "J01",
+  "claimed_skills": [
+   "S01",
+   "S02",
+   "S03",
+   "S04",
+   "S30"
+  ],
+  "artefacts": [
+   "Wrote a Python script that sorts my class attendance sheets",
+   "Built a quiz game in JavaScript"
+  ]
+ },
+ {
+  "learner_id": "L090",
+  "first_name": "Manjunath",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 57.5,
+  "preferred_language": "Hindi",
+  "device": "mid smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 3,
+  "target_role": "J05",
+  "claimed_skills": [
+   "S02",
+   "S06",
+   "S07",
+   "S08",
+   "S10",
+   "S11",
+   "S12",
+   "S23"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript",
+   "Maintain a monthly expense tracker in Excel with charts"
+  ]
+ },
+ {
+  "learner_id": "L091",
+  "first_name": "Imran",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 64.0,
+  "preferred_language": "Telugu",
+  "device": "shared laptop",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 15,
+  "target_role": "J05",
+  "claimed_skills": [
+   "S01",
+   "S06",
+   "S07",
+   "S12",
+   "S16",
+   "S18",
+   "S22",
+   "S27"
+  ],
+  "artefacts": [
+   "No projects listed"
+  ]
+ },
+ {
+  "learner_id": "L092",
+  "first_name": "Pooja",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 68.2,
+  "preferred_language": "Kannada",
+  "device": "shared laptop",
+  "connectivity": "patchy",
+  "weekly_hours_available": 3,
+  "target_role": "J02",
+  "claimed_skills": [
+   "S02",
+   "S05",
+   "S06",
+   "S07",
+   "S16",
+   "S19",
+   "S22",
+   "S25"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript",
+   "Made a small student-marks database and wrote queries to rank students"
+  ]
+ },
+ {
+  "learner_id": "L093",
+  "first_name": "Meera",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 49.1,
+  "preferred_language": "Kannada",
+  "device": "own laptop",
+  "connectivity": "patchy",
+  "weekly_hours_available": 15,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S01",
+   "S04",
+   "S06",
+   "S10",
+   "S14",
+   "S19",
+   "S31"
+  ],
+  "artefacts": [
+   "Maintain a monthly expense tracker in Excel with charts",
+   "Wrote a Python script that sorts my class attendance sheets"
+  ]
+ },
+ {
+  "learner_id": "L094",
+  "first_name": "Kavya",
+  "gender": "F",
+  "college_tier": "Tier 2",
+  "marks_percent": 65.6,
+  "preferred_language": "Marathi",
+  "device": "basic smartphone",
+  "connectivity": "stable",
+  "weekly_hours_available": 5,
+  "target_role": "J08",
+  "claimed_skills": [
+   "S06",
+   "S07",
+   "S08",
+   "S11",
+   "S14",
+   "S21",
+   "S24",
+   "S28"
+  ],
+  "artefacts": [
+   "Worked weekends at a mobile shop answering customers"
+  ]
+ },
+ {
+  "learner_id": "L095",
+  "first_name": "Kavya",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 62.6,
+  "preferred_language": "Telugu",
+  "device": "mid smartphone",
+  "connectivity": "stable",
+  "weekly_hours_available": 5,
+  "target_role": "J01",
+  "claimed_skills": [
+   "S01",
+   "S09",
+   "S15",
+   "S17",
+   "S18",
+   "S19",
+   "S26"
+  ],
+  "artefacts": [
+   "Wrote a Python script that sorts my class attendance sheets",
+   "Tested my friend's app and wrote 20 bug reports"
+  ]
+ },
+ {
+  "learner_id": "L096",
+  "first_name": "Zoya",
+  "gender": "F",
+  "college_tier": "Tier 2",
+  "marks_percent": 66.2,
+  "preferred_language": "Kannada",
+  "device": "own laptop",
+  "connectivity": "patchy",
+  "weekly_hours_available": 5,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S01",
+   "S02",
+   "S03",
+   "S08",
+   "S10",
+   "S16",
+   "S18",
+   "S23"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript",
+   "Built a 3-page website for my uncle's tailoring shop"
+  ]
+ },
+ {
+  "learner_id": "L097",
+  "first_name": "Manjunath",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 68.1,
+  "preferred_language": "Telugu",
+  "device": "own laptop",
+  "connectivity": "stable",
+  "weekly_hours_available": 10,
+  "target_role": "J02",
+  "claimed_skills": [
+   "S02",
+   "S03",
+   "S07",
+   "S13",
+   "S14",
+   "S17",
+   "S29"
+  ],
+  "artefacts": [
+   "Made charts of our village's rainfall data",
+   "Built a quiz game in JavaScript"
+  ]
+ },
+ {
+  "learner_id": "L098",
+  "first_name": "Zoya",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 77.6,
+  "preferred_language": "English",
+  "device": "mid smartphone",
+  "connectivity": "stable",
+  "weekly_hours_available": 3,
+  "target_role": "J02",
+  "claimed_skills": [
+   "S01",
+   "S02",
+   "S04",
+   "S13",
+   "S14",
+   "S19",
+   "S27"
+  ],
+  "artefacts": [
+   "Wrote a Python script that sorts my class attendance sheets",
+   "Made charts of our village's rainfall data"
+  ]
+ },
+ {
+  "learner_id": "L099",
+  "first_name": "Arjun",
+  "gender": "M",
+  "college_tier": "Tier 2",
+  "marks_percent": 52.4,
+  "preferred_language": "Kannada",
+  "device": "basic smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 10,
+  "target_role": "J04",
+  "claimed_skills": [
+   "S06",
+   "S08",
+   "S09",
+   "S14",
+   "S15",
+   "S21"
+  ],
+  "artefacts": [
+   "Wrote a Python script that sorts my class attendance sheets",
+   "Tested my friend's app and wrote 20 bug reports"
+  ]
+ },
+ {
+  "learner_id": "L100",
+  "first_name": "Rohan",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 69.8,
+  "preferred_language": "Telugu",
+  "device": "basic smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 15,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S01",
+   "S06",
+   "S14",
+   "S15",
+   "S20",
+   "S29"
+  ],
+  "artefacts": [
+   "Wrote a Python script that sorts my class attendance sheets",
+   "Built a quiz game in JavaScript"
+  ]
+ },
+ {
+  "learner_id": "L101",
+  "first_name": "Harpreet",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 60.5,
+  "preferred_language": "Telugu",
+  "device": "mid smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 5,
+  "target_role": "J05",
+  "claimed_skills": [
+   "S02",
+   "S06",
+   "S09",
+   "S11",
+   "S22"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript",
+   "Worked weekends at a mobile shop answering customers"
+  ]
+ },
+ {
+  "learner_id": "L102",
+  "first_name": "Rohan",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 63.4,
+  "preferred_language": "Hindi",
+  "device": "mid smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 5,
+  "target_role": "J08",
+  "claimed_skills": [
+   "S01",
+   "S07",
+   "S09",
+   "S12",
+   "S17",
+   "S27"
+  ],
+  "artefacts": [
+   "Worked weekends at a mobile shop answering customers",
+   "Wrote a Python script that sorts my class attendance sheets"
+  ]
+ },
+ {
+  "learner_id": "L103",
+  "first_name": "Vikram",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 72.0,
+  "preferred_language": "Kannada",
+  "device": "shared laptop",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 10,
+  "target_role": "J08",
+  "claimed_skills": [
+   "S02",
+   "S04",
+   "S05",
+   "S06",
+   "S12",
+   "S18",
+   "S25"
+  ],
+  "artefacts": [
+   "Made a small student-marks database and wrote queries to rank students"
+  ]
+ },
+ {
+  "learner_id": "L104",
+  "first_name": "Asha",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 57.8,
+  "preferred_language": "Kannada",
+  "device": "basic smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 3,
+  "target_role": "J04",
+  "claimed_skills": [
+   "S02",
+   "S03",
+   "S05",
+   "S08",
+   "S09",
+   "S10",
+   "S29"
+  ],
+  "artefacts": [
+   "Built a quiz game in JavaScript",
+   "Built a 3-page website for my uncle's tailoring shop"
+  ]
+ },
+ {
+  "learner_id": "L105",
+  "first_name": "Harpreet",
+  "gender": "M",
+  "college_tier": "Tier 2",
+  "marks_percent": 63.4,
+  "preferred_language": "Kannada",
+  "device": "own laptop",
+  "connectivity": "patchy",
+  "weekly_hours_available": 3,
+  "target_role": "J08",
+  "claimed_skills": [
+   "S03",
+   "S06",
+   "S08",
+   "S14",
+   "S26"
+  ],
+  "artefacts": [
+   "Built a 3-page website for my uncle's tailoring shop"
+  ]
+ },
+ {
+  "learner_id": "L106",
+  "first_name": "Meera",
+  "gender": "F",
+  "college_tier": "Tier 1",
+  "marks_percent": 64.4,
+  "preferred_language": "Telugu",
+  "device": "shared laptop",
+  "connectivity": "patchy",
+  "weekly_hours_available": 15,
+  "target_role": "J05",
+  "claimed_skills": [
+   "S02",
+   "S05",
+   "S06",
+   "S07",
+   "S09",
+   "S10",
+   "S26"
+  ],
+  "artefacts": [
+   "Tested my friend's app and wrote 20 bug reports",
+   "Maintain a monthly expense tracker in Excel with charts"
+  ]
+ },
+ {
+  "learner_id": "L107",
+  "first_name": "Lakshmi",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 61.8,
+  "preferred_language": "Kannada",
+  "device": "shared laptop",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 10,
+  "target_role": "J07",
+  "claimed_skills": [
+   "S09",
+   "S10",
+   "S11",
+   "S14",
+   "S16",
+   "S26"
+  ],
+  "artefacts": [
+   "Tested my friend's app and wrote 20 bug reports",
+   "Maintain a monthly expense tracker in Excel with charts"
+  ]
+ },
+ {
+  "learner_id": "L108",
+  "first_name": "Rohan",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 75.8,
+  "preferred_language": "English",
+  "device": "shared laptop",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 5,
+  "target_role": "J01",
+  "claimed_skills": [
+   "S01",
+   "S03",
+   "S04",
+   "S10",
+   "S14",
+   "S19",
+   "S26"
+  ],
+  "artefacts": [
+   "Built a 3-page website for my uncle's tailoring shop"
+  ]
+ },
+ {
+  "learner_id": "L109",
+  "first_name": "Basavaraj",
+  "gender": "M",
+  "college_tier": "Tier 2",
+  "marks_percent": 69.8,
+  "preferred_language": "Hindi",
+  "device": "basic smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 10,
+  "target_role": "J04",
+  "claimed_skills": [
+   "S08",
+   "S11",
+   "S14",
+   "S29",
+   "S30",
+   "S32"
+  ],
+  "artefacts": [
+   "No projects listed"
+  ]
+ },
+ {
+  "learner_id": "L110",
+  "first_name": "Arjun",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 48,
+  "preferred_language": "Kannada",
+  "device": "mid smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 3,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S01",
+   "S04",
+   "S06",
+   "S13",
+   "S15",
+   "S19",
+   "S28"
+  ],
+  "artefacts": [
+   "Made charts of our village's rainfall data"
+  ]
+ },
+ {
+  "learner_id": "L111",
+  "first_name": "Manjunath",
+  "gender": "M",
+  "college_tier": "Tier 3",
+  "marks_percent": 51.0,
+  "preferred_language": "Hindi",
+  "device": "basic smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 8,
+  "target_role": "J04",
+  "claimed_skills": [
+   "S06",
+   "S08",
+   "S11",
+   "S14",
+   "S18",
+   "S27"
+  ],
+  "artefacts": [
+   "No projects listed"
+  ]
+ },
+ {
+  "learner_id": "L112",
+  "first_name": "Meera",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 74.9,
+  "preferred_language": "Kannada",
+  "device": "basic smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 3,
+  "target_role": "J03",
+  "claimed_skills": [
+   "S09",
+   "S11",
+   "S12",
+   "S17",
+   "S20",
+   "S27",
+   "S28"
+  ],
+  "artefacts": [
+   "Tested my friend's app and wrote 20 bug reports"
+  ]
+ },
+ {
+  "learner_id": "L113",
+  "first_name": "Asha",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 75.0,
+  "preferred_language": "Marathi",
+  "device": "basic smartphone",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 5,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S01",
+   "S04",
+   "S05",
+   "S07",
+   "S12",
+   "S13",
+   "S23",
+   "S24"
+  ],
+  "artefacts": [
+   "Wrote a Python script that sorts my class attendance sheets",
+   "Worked weekends at a mobile shop answering customers"
+  ]
+ },
+ {
+  "learner_id": "L114",
+  "first_name": "Lakshmi",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 67.0,
+  "preferred_language": "Hindi",
+  "device": "own laptop",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 10,
+  "target_role": "J02",
+  "claimed_skills": [
+   "S05",
+   "S10",
+   "S14",
+   "S18",
+   "S23",
+   "S28"
+  ],
+  "artefacts": [
+   "Made a small student-marks database and wrote queries to rank students",
+   "Write the notices and reports for our college club"
+  ]
+ },
+ {
+  "learner_id": "L115",
+  "first_name": "Shweta",
+  "gender": "F",
+  "college_tier": "Tier 2",
+  "marks_percent": 76.2,
+  "preferred_language": "English",
+  "device": "basic smartphone",
+  "connectivity": "stable",
+  "weekly_hours_available": 15,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S01",
+   "S05",
+   "S06",
+   "S07",
+   "S08",
+   "S10",
+   "S19"
+  ],
+  "artefacts": [
+   "Made a small student-marks database and wrote queries to rank students",
+   "Maintain a monthly expense tracker in Excel with charts"
+  ]
+ },
+ {
+  "learner_id": "L116",
+  "first_name": "Ritu",
+  "gender": "F",
+  "college_tier": "Tier 3",
+  "marks_percent": 63.9,
+  "preferred_language": "English",
+  "device": "shared laptop",
+  "connectivity": "patchy",
+  "weekly_hours_available": 8,
+  "target_role": "J08",
+  "claimed_skills": [
+   "S01",
+   "S03",
+   "S04",
+   "S07",
+   "S08",
+   "S09",
+   "S23"
+  ],
+  "artefacts": [
+   "Wrote a Python script that sorts my class attendance sheets",
+   "Built a 3-page website for my uncle's tailoring shop"
+  ]
+ },
+ {
+  "learner_id": "L117",
+  "first_name": "Lakshmi",
+  "gender": "F",
+  "college_tier": "Tier 2",
+  "marks_percent": 65.4,
+  "preferred_language": "English",
+  "device": "shared laptop",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 10,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S03",
+   "S05",
+   "S07",
+   "S22",
+   "S24",
+   "S28",
+   "S31"
+  ],
+  "artefacts": [
+   "Built a 3-page website for my uncle's tailoring shop"
+  ]
+ },
+ {
+  "learner_id": "L118",
+  "first_name": "Divya",
+  "gender": "F",
+  "college_tier": "Tier 2",
+  "marks_percent": 69.5,
+  "preferred_language": "Kannada",
+  "device": "basic smartphone",
+  "connectivity": "patchy",
+  "weekly_hours_available": 8,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S01",
+   "S09",
+   "S14",
+   "S19",
+   "S22",
+   "S23",
+   "S24",
+   "S30"
+  ],
+  "artefacts": [
+   "Tested my friend's app and wrote 20 bug reports",
+   "Fixed the lab's printer and network issues for my college"
+  ]
+ },
+ {
+  "learner_id": "L119",
+  "first_name": "Shweta",
+  "gender": "F",
+  "college_tier": "Tier 2",
+  "marks_percent": 71.6,
+  "preferred_language": "Kannada",
+  "device": "mid smartphone",
+  "connectivity": "stable",
+  "weekly_hours_available": 3,
+  "target_role": "J07",
+  "claimed_skills": [
+   "S03",
+   "S05",
+   "S13",
+   "S14",
+   "S16",
+   "S24",
+   "S28"
+  ],
+  "artefacts": [
+   "Made charts of our village's rainfall data",
+   "Worked weekends at a mobile shop answering customers"
+  ]
+ },
+ {
+  "learner_id": "L120",
+  "first_name": "Suresh",
+  "gender": "M",
+  "college_tier": "Tier 2",
+  "marks_percent": 62.5,
+  "preferred_language": "Telugu",
+  "device": "own laptop",
+  "connectivity": "daily data limit",
+  "weekly_hours_available": 15,
+  "target_role": "J06",
+  "claimed_skills": [
+   "S03",
+   "S06",
+   "S07",
+   "S10",
+   "S13",
+   "S14",
+   "S16"
+  ],
+  "artefacts": [
+   "Built a 3-page website for my uncle's tailoring shop",
+   "Made charts of our village's rainfall data"
+  ]
+ }
+]

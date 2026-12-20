@@ -1,0 +1,33 @@
+skill_id,skill,category,prerequisites,also_called
+S01,Python,Programming,,
+S02,JavaScript,Programming,,JS
+S03,HTML and CSS,Web,,
+S04,Git and version control,Tools,,
+S05,SQL,Data,,databases
+S06,Data structures,Programming,S01,DSA
+S07,Debugging,Programming,S01,
+S08,APIs and JSON,Web,S02,
+S09,Software testing,Quality,S01,
+S10,Excel and spreadsheets,Data,,
+S11,Statistics basics,Data,,
+S12,Data cleaning,Data,S10,
+S13,Data visualisation,Data,S10,
+S14,Pandas,Data,S01,dataframes
+S15,Machine learning basics,Data,S01 S11,
+S16,Written communication,Communication,,email writing
+S17,Explaining ideas clearly,Communication,,
+S18,Teamwork,Communication,,
+S19,Time management,Communication,,
+S20,Networking basics,IT,,
+S21,Linux basics,IT,,
+S22,Cloud basics,IT,S20,
+S23,Troubleshooting,Support,,
+S24,Customer handling,Support,S16,
+S25,Ticketing tools,Support,,
+S26,Requirement gathering,Business,S16 S17,
+S27,Process mapping,Business,,
+S28,Backend development,Programming,S01 S05 S08,
+S29,Frontend development,Web,S02 S03,
+S30,Test case design,Quality,S09,
+S31,Attention to detail,Quality,,
+S32,Problem solving,Programming,,

@@ -1,0 +1,23 @@
+answer_id,prompt_id,language,human_score_0_to_4,answer_text
+A001,P1,en,4,"Think of the index at the back of a textbook. Without it you read every page to find a topic. With it you jump straight to the page. A database index is the same: a sorted shortcut so searches over lakhs of orders are quick. The cost is a bit more space and slower writes, so we index only what we search often, like customer phone."
+A002,P1,en,3,An index is like a contents page for the data. It helps the database find rows faster without reading all of them. It uses extra storage.
+A003,P1,en,2,It makes the database faster. You add it to columns so searching works better.
+A004,P1,en,1,An index is a data structure used to optimise query performance by reducing the time complexity of lookups.
+A005,P1,en,1,Index is the first page of a book.
+A006,P1,en,0,I do not know.
+A007,P1,hi,3,"इंडेक्स किताब के पीछे की सूची जैसा होता है। उससे हमें सीधे सही पन्ना मिल जाता है, पूरी किताब नहीं पढ़नी पड़ती। डेटाबेस में भी यही होता है, ढूँढना तेज़ हो जाता है, पर थोड़ी जगह ज़्यादा लगती है।"
+A008,P1,kn,3,"ಇಂಡೆಕ್ಸ್ ಎಂದರೆ ಪುಸ್ತಕದ ಹಿಂದಿನ ಪಟ್ಟಿ ಇದ್ದಂತೆ. ಅದರಿಂದ ನಮಗೆ ಬೇಕಾದ ಪುಟ ನೇರವಾಗಿ ಸಿಗುತ್ತದೆ. ಡೇಟಾಬೇಸ್‌ನಲ್ಲಿ ಹುಡುಕಾಟ ವೇಗವಾಗುತ್ತದೆ, ಆದರೆ ಸ್ವಲ್ಪ ಹೆಚ್ಚು ಜಾಗ ಬೇಕಾಗುತ್ತದೆ."
+A009,P2,en,4,"First I would check whether the drop is real and where: compare by week, product, city and channel. If it is only one channel, say ads, I check what changed there. Then website problems like checkout errors or slow pages, then stock-outs on top products, then price changes and competitors. I start with the data split because it narrows the cause cheaply before I guess."
+A010,P2,en,3,I would look at sales by week and by product to see where it fell. Then check if the website had problems or if popular items went out of stock.
+A011,P2,en,2,"Check ads, check prices, check website."
+A012,P2,en,1,Sales dropped because of bad marketing. They should spend more on ads.
+A013,P2,en,0,Sales go up and down.
+A014,P2,hi,3,"सबसे पहले देखूँगा कि गिरावट किस हफ़्ते, किस सामान और किस शहर में हुई। फिर देखूँगा कि वेबसाइट में दिक्कत थी या ज़रूरी सामान स्टॉक में नहीं था।"
+A015,P2,kn,2,ಮೊದಲು ಯಾವ ವಾರ ಮತ್ತು ಯಾವ ವಸ್ತುವಿನ ಮಾರಾಟ ಕಡಿಮೆಯಾಯಿತು ಎಂದು ನೋಡುತ್ತೇನೆ. ನಂತರ ಜಾಹೀರಾತು ಮತ್ತು ಬೆಲೆ ಪರಿಶೀಲಿಸುತ್ತೇನೆ.
+A016,P3,en,4,"I built a bus-pass tracker for my college. I wrote the database and the pass-expiry reminders; a friend did the screens. Early on, two students got the same pass number because I generated numbers from the date only. I found it by testing with 50 fake entries and fixed it with a unique ID. I would add a way to renew online next."
+A017,P3,en,3,"I made a library book tracker in Python. I wrote the part that records borrowed books. It crashed when the book name had a comma, so I changed how I saved the file."
+A018,P3,en,2,I made a website for a shop. It had a home page and contact page. It was good.
+A019,P3,en,1,Our team made a hospital management system. It was a big project and the team worked hard.
+A020,P3,en,0,I have not built anything yet.
+A021,P3,hi,3,"मैंने कॉलेज क्लब के लिए रजिस्ट्रेशन फ़ॉर्म बनाया। डेटा सेव करने का हिस्सा मेरा था। शुरू में एक ही व्यक्ति दो बार जुड़ जाता था, मैंने फ़ोन नंबर से जाँच जोड़कर ठीक किया।"
+A022,P3,kn,3,"ನಾನು ನಮ್ಮ ಕ್ಲಬ್‌ಗಾಗಿ ಒಂದು ಹಾಜರಾತಿ ಪಟ್ಟಿ ಮಾಡಿದೆ. ಡೇಟಾ ಉಳಿಸುವ ಭಾಗ ನನ್ನದು. ಮೊದಲು ಹೆಸರು ಎರಡು ಬಾರಿ ಬರುತ್ತಿತ್ತು, ಅದನ್ನು ಪರಿಶೀಲನೆ ಸೇರಿಸಿ ಸರಿಪಡಿಸಿದೆ."
